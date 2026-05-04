@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(135deg, #d21178, #1e293b, #334155);
+    color: #f8fafc;
+    font-family: 'Courier New', monospace;
+    padding: 30px;
+    line-height: 1.8;
+    font-size: 22px;
+    justify-content: center;
+    text-align: center;
+}
